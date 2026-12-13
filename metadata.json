@@ -1,0 +1,6 @@
+{
+  "name": "Kuis Informatika Kelas 10",
+  "description": "Aplikasi kuis interaktif Informatika Kelas 10 mencakup Berpikir Komputasional, Konsep Web Scraping, dan Modul Web Scraping dengan pengerjaan satu kali dan nilai maksimal 78.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
